@@ -25,6 +25,7 @@ from extract_utils.utils import (
 )
 
 namespace_imports = [
+    'device/oneplus/sm7250-common',
     'hardware/oplus',
     'vendor/oneplus/sm7250-common',
     'vendor/qcom/opensource/display',
@@ -90,6 +91,32 @@ blob_fixups: blob_fixups_user_type = {
         .sig_replace('F1 E9 D3 84 52 49 3F A0 72', 'F1 A9 00 80 52 09 00 A0 72'),
     'vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so': blob_fixup()
         .call(blob_fixup_nop_call, 'bl', '__cfi_check', '_ZN7android8hardware22configureRpcThreadpoolEmb@plt'),
+    (
+        'odm/lib64/hw/fingerprint.18821_goodix9508_G2_4.default.so',
+        'odm/lib64/hw/fingerprint.18857_goodix9508_G2_4.default.so',
+        'odm/lib64/hw/fingerprint.18865_goodix9558_G3.default.so',
+        'odm/lib64/hw/fingerprint.19805_goodix9638_G6_3.default.so',
+        'odm/lib64/hw/fingerprint.19805_goodix9678_G6_7.default.so',
+        'odm/lib64/hw/fingerprint.19811_goodix9638_G6.default.so',
+        'odm/lib64/hw/fingerprint.20801_goodix9558_G3.default.so',
+        'odm/lib64/hw/fingerprint.20813_goodix9578_G3.default.so',
+        'odm/lib64/hw/fingerprint.20828_goodix9678.default.so',
+        'odm/lib64/hw/fingerprint.goodix9608_G5.default.so',
+        'odm/lib64/hw/fingerprint.goodix9638_G6.default.so',
+        'odm/lib64/libgf_hal_19805_G6_3_oplus.so',
+        'odm/lib64/libgf_hal_19805_G6_7_oplus.so',
+        'odm/lib64/libgf_hal_19811_G6_oplus.so',
+        'odm/lib64/libgf_hal_20828_G6_7_oplus.so',
+        'odm/lib64/libgf_hal_G5_oplus.so',
+        'odm/lib64/libgf_hal_G6_oplus.so',
+        'odm/lib64/libgf_ud_hal_18821_G2_4_oplus.so',
+        'odm/lib64/libgf_ud_hal_18857_G2_4_oplus.so',
+        'odm/lib64/libgf_ud_hal_18865_G3_oplus.so',
+        'odm/lib64/libgf_ud_hal_20801_G3_oplus.so',
+        'odm/lib64/libgf_ud_hal_20813_G3_oplus.so',
+        'vendor/lib64/libcvpcpuRev_skel.so',
+    ): blob_fixup()
+        .replace_needed('libion.so', 'libion_qsecom_shim.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
