@@ -4,6 +4,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+TARGET_KERNEL_VERSION := 5.15
+
 # Include the common OEM chipset BoardConfig.
 include device/oneplus/sm7250-common/BoardConfigCommon.mk
 
