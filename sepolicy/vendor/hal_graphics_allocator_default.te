@@ -1,0 +1,10 @@
+allow hal_graphics_allocator_default {
+    vendor_avicii_display_system_heap_device
+    vendor_avicii_display_protected_heap_device
+    vendor_avicii_display_dsp_heap_device
+}:chr_file { getattr open read ioctl };
+allowxperm hal_graphics_allocator_default {
+    vendor_avicii_display_system_heap_device
+    vendor_avicii_display_protected_heap_device
+    vendor_avicii_display_dsp_heap_device
+}:chr_file ioctl 0x4800;
