@@ -1,3 +1,5 @@
 /dev/dma_heap/qcom,system(-uncached)?    u:object_r:vendor_avicii_display_system_heap_device:s0
 /dev/dma_heap/qcom,secure-pixel          u:object_r:vendor_avicii_display_protected_heap_device:s0
 /dev/dma_heap/qcom,(adsp|secure-cdsp)    u:object_r:vendor_avicii_display_dsp_heap_device:s0
+/sys/devices/platform/soc/9c0000\.qcom,qupv3_1_geni_se/994000\.i2c/i2c-[0-9]+/[0-9]+-0055/power_supply/battery(/.*)?    u:object_r:sysfs_batteryinfo:s0
+/sys/devices/platform/soc/9c0000\.qcom,qupv3_1_geni_se/994000\.i2c/i2c-[0-9]+/[0-9]+-0055/power_supply/battery/wakeup(/.*)?    u:object_r:sysfs_wakeup:s0
