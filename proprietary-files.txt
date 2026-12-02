@@ -196,39 +196,6 @@ odm/etc/samsung1024_ams644vk04_eyeprotect_data.xml
 odm/etc/samsung1024_ams644vk04_srgb_eyeprotect_data.xml
 vendor/etc/qdcm_calib_data_samsung_ams644vk04_fhd_cmd_mode_dsc_dsi_panel.xml
 
-# Fingerprint
-odm/lib64/hw/fingerprint.18821_goodix9508_G2_4.default.so
-odm/lib64/hw/fingerprint.18857_goodix9508_G2_4.default.so
-odm/lib64/hw/fingerprint.18865_goodix9558_G3.default.so
-odm/lib64/hw/fingerprint.19805_goodix9638_G6_3.default.so
-odm/lib64/hw/fingerprint.19805_goodix9678_G6_7.default.so
-odm/lib64/hw/fingerprint.19811_goodix9638_G6.default.so
-odm/lib64/hw/fingerprint.20801_goodix9558_G3.default.so
-odm/lib64/hw/fingerprint.20813_goodix9578_G3.default.so
-odm/lib64/hw/fingerprint.20828_goodix9678.default.so
-odm/lib64/hw/fingerprint.goodix9608_G5.default.so
-odm/lib64/hw/fingerprint.goodix9638_G6.default.so
-odm/lib64/libgf_hal_19805_G6_3_oplus.so
-odm/lib64/libgf_hal_19805_G6_7_oplus.so
-odm/lib64/libgf_hal_19811_G6_oplus.so
-odm/lib64/libgf_hal_20828_G6_7_oplus.so
-odm/lib64/libgf_hal_G5_oplus.so
-odm/lib64/libgf_hal_G6_oplus.so
-odm/lib64/libgf_ud_hal_18821_G2_4_oplus.so
-odm/lib64/libgf_ud_hal_18857_G2_4_oplus.so
-odm/lib64/libgf_ud_hal_18865_G3_oplus.so
-odm/lib64/libgf_ud_hal_20801_G3_oplus.so
-odm/lib64/libgf_ud_hal_20813_G3_oplus.so
-odm/vendor/firmware/gfp9558.b00
-odm/vendor/firmware/gfp9558.b01
-odm/vendor/firmware/gfp9558.b02
-odm/vendor/firmware/gfp9558.b03
-odm/vendor/firmware/gfp9558.b04
-odm/vendor/firmware/gfp9558.b05
-odm/vendor/firmware/gfp9558.b06
-odm/vendor/firmware/gfp9558.b07
-odm/vendor/firmware/gfp9558.mdt
-
 # Graphics (Adreno firmware)
 vendor/firmware/a650_gmu.bin
 vendor/firmware/a650_sqe.fw
